@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d18">
+<title>ResourcePack Hub | جستجوی ریسورس‌پک</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&family=Press+Start+2P&display=swap');
+:root{--bg:#17130e;--panel:#2b2117;--panel2:#3b2b1c;--line:#665039;--muted:#c0aa83;--text:#fff4d6;--accent:#5b9b35;--cyan:#8bc34a;--green:#a3d977}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#253d1e 0,#1d2d18 190px,#17130e 430px),var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;min-height:100vh;background-attachment:fixed}
+.wrap{width:min(1180px,calc(100% - 36px));margin:auto}.top{display:flex;align-items:center;justify-content:space-between;padding:23px 0;border-bottom:1px solid #ffffff12}.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:20px;letter-spacing:-.5px}.logo{width:43px;height:43px;border-radius:2px;background:#263d1c;border:3px solid #8b6a3e;display:grid;place-items:center;overflow:hidden;flex-shrink:0;box-shadow:inset 0 0 0 2px #182b13}.logo img{width:100%;height:100%;object-fit:contain;display:block}.topnote{color:var(--muted);font-size:12px}.hero{text-align:center;padding:68px 0 36px}.pill{display:inline-flex;align-items:center;gap:8px;border:2px solid #8a6a3e;background:#344f25;color:#e5f3c5;border-radius:3px;padding:7px 15px;font-size:12px;box-shadow:inset 0 -3px #243a19}.dot{width:8px;height:8px;border-radius:0;background:#9bd45c;box-shadow:0 0 7px #9bd45c}h1{font-size:clamp(32px,5vw,56px);line-height:1.3;margin:19px 0 10px;font-weight:900;letter-spacing:-1.5px}h1 span{background:linear-gradient(90deg,#a78bfa,#67e8f9);background-clip:text;color:transparent}.sub{color:var(--muted);font-size:15px;max-width:650px;margin:0 auto 29px;line-height:2}
+.searchbox{max-width:760px;margin:auto;display:flex;gap:9px;padding:8px;background:#332719;border:3px solid #80613b;border-radius:3px;box-shadow:inset 0 0 0 2px #1b140d,0 8px 0 #100c08,0 20px 45px #0006}.searchbox input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:white;font:inherit;padding:9px 13px;font-size:15px}.searchbox input::placeholder{color:#71809b}.btn{border:2px solid #a7cf68;border-radius:2px;padding:12px 22px;color:#fff;font:800 14px Vazirmatn;cursor:pointer;background:linear-gradient(180deg,#6da83c,#477b2b);box-shadow:inset 0 -4px #315a20,0 3px 0 #17240f;transition:.15s}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:15px auto 0}.filters select{background:#332719;color:#fff0cc;border:2px solid #80613b;padding:10px 13px;border-radius:2px;font:13px Vazirmatn;outline:none}
+.stats{display:flex;justify-content:center;gap:32px;color:var(--muted);font-size:12px;margin-top:25px}.stats b{color:#e2e8f0;font-size:15px;margin-left:5px}
+.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:42px 0 17px}.sectionhead h2{font-size:19px;margin:0}.count{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;padding-bottom:50px}.card{background:linear-gradient(145deg,#49351f,#302317);border:3px solid #80613b;border-radius:2px;overflow:hidden;transition:.18s;min-width:0;box-shadow:0 5px 0 #100c08}.card:hover{transform:translateY(-3px);border-color:#a4c96a;box-shadow:0 8px 0 #100c08}.cover{height:155px;background:linear-gradient(135deg,#456b2d,#263d1c);position:relative;overflow:hidden;border-bottom:3px solid #80613b}.cover img{width:100%;height:100%;object-fit:cover;display:block}.cover:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#111827aa)}.cardbody{padding:16px}.titleline{display:flex;align-items:center;gap:11px}.icon{width:44px;height:44px;border-radius:12px;object-fit:cover;background:#26334a;border:1px solid #ffffff18;flex-shrink:0}.name{font-size:16px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.author{color:var(--muted);font-size:11px;margin-top:2px}.desc{color:#aab6ca;font-size:12px;line-height:1.9;min-height:46px;margin:13px 0}.meta{display:flex;gap:13px;flex-wrap:wrap;color:#91a0b8;font-size:11px;padding:11px 0;border-top:1px solid #ffffff10}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:13px}.tag{font-size:10px;color:#c4b5fd;background:#8b5cf61b;border:1px solid #8b5cf633;border-radius:7px;padding:4px 7px}.actions{display:flex;gap:8px}.download{flex:1;text-align:center;text-decoration:none;background:linear-gradient(180deg,#6da83c,#477b2b);border:2px solid #a7cf68;box-shadow:inset 0 -3px #315a20;color:#fff;padding:9px;border-radius:2px;font-size:12px;font-weight:800;cursor:pointer}.project{color:#f4dfb0;text-decoration:none;border:2px solid #80613b;background:#3c2c1c;border-radius:2px;padding:8px 12px;font:700 11px Vazirmatn;cursor:pointer}.state{grid-column:1/-1;text-align:center;padding:55px 15px;color:var(--muted);background:#11182788;border:1px dashed #ffffff22;border-radius:18px}.spinner{width:28px;height:28px;border:3px solid #ffffff22;border-top-color:#a78bfa;border-radius:50%;animation:spin .8s linear infinite;margin:0 auto 12px}@keyframes spin{to{transform:rotate(360deg)}}footer{border-top:1px solid #ffffff12;padding:22px 0 35px;color:#75839b;font-size:11px;text-align:center;line-height:2}footer a{color:#a78bfa;text-decoration:none}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.wrap{width:calc(100% - 24px)}.hero{padding-top:45px}.grid{grid-template-columns:1fr}.topnote{display:none}.stats{gap:15px}.searchbox{border-radius:14px}.searchbox .btn{padding:10px 15px}.sectionhead{margin-top:30px}}
+
+.detailpage{display:none;padding:26px 0 55px}.detailtop{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}.backbtn{background:#1b2940;color:#dbeafe;border:1px solid var(--line);border-radius:10px;padding:10px 15px;font:700 13px Vazirmatn;cursor:pointer}.detailhero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:22px;background:linear-gradient(145deg,#49351f,#302317);border:3px solid #80613b;border-radius:2px;padding:20px;margin-bottom:20px;box-shadow:0 5px 0 #100c08}.detailhero h2{font-size:27px;margin:0 0 7px}.detailhero p{color:#aab6ca;line-height:2;font-size:13px}.detailcover{width:100%;height:240px;object-fit:cover;border-radius:14px;background:#202b40}.detailstats{display:flex;gap:16px;flex-wrap:wrap;color:#aab6ca;font-size:12px;margin:14px 0}.detailgallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 26px}.detailgallery img{width:100%;height:150px;object-fit:cover;border-radius:12px;border:1px solid #ffffff16}.detailsection{font-size:19px;margin:24px 0 13px}.versionlist{display:grid;gap:12px}.versionitem{background:#332719;border:2px solid #80613b;border-radius:2px;padding:16px;box-shadow:0 3px 0 #100c08}.versionhead{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.versionname{font-weight:800}.versionmeta{color:var(--muted);font-size:11px;margin-top:6px;line-height:2}.fileline{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0 0;margin-top:12px;border-top:1px solid #ffffff12;flex-wrap:wrap}.fileline a{color:white;background:linear-gradient(120deg,#059669,#0d9488);padding:8px 14px;border-radius:9px;text-decoration:none;font-size:12px;font-weight:800}.fileinfo{font-size:12px;color:#b8c5d9;direction:ltr;text-align:left;overflow-wrap:anywhere}.detailloading{padding:60px;text-align:center;color:var(--muted)}@media(max-width:700px){.detailhero{grid-template-columns:1fr}.detailcover{height:190px}.detailgallery{grid-template-columns:1fr 1fr}.detailgallery img{height:120px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand"><div class="logo"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAACXBIWXMAAA6mAAAOpgGH3KlvAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAMAUExURTQ0NDY2NlxcXE5OTk1NTS8vLzAwMDg4OFpaWltbW0xMTEtLSywsLFlZWVhYWEZGRikpKTc3NyoqKgwMDEJCQkFBQSgoKCcnJ1ZWVkNDQ1VVVT4+PiQkJFRUVFJSUjo6OiMjIw4ODlBQUAkJCSEhIQoKCkpKSjMzMx4eHg0NDUdHRw8PDy4uLhsbGzg3OSsrKxgYGBEREUBAQBoaGhMTExYWFhcXFxISEhAQEAAAADo6Ojs7Ozw8PD09PT4+Pj8/P0BAQEFBQUJCQkNDQ0REREVFRUZGRkdHR0hISElJSUpKSktLS0xMTE1NTU5OTk9PT1BQUFFRUVJSUlNTU1RUVFVVVVZWVldXV1hYWFlZWVpaWltbW1xcXF1dXV5eXl9fX2BgYGFhYWJiYmNjY2RkZGVlZWZmZmdnZ2hoaGlpaWpqamtra2xsbG1tbW5ubm9vb3BwcHFxcXJycnNzc3R0dHV1dXZ2dnd3d3h4eHl5eXp6ent7e3x8fH19fX5+fn9/f4CAgIGBgYKCgoODg4SEhIWFhYaGhoeHh4iIiImJiYqKiouLi4yMjI2NjY6Ojo+Pj5CQkJGRkZKSkpOTk5SUlJWVlZaWlpeXl5iYmJmZmZqampubm5ycnJ2dnZ6enp+fn6CgoKGhoaKioqOjo6SkpKWlpaampqenp6ioqKmpqaqqqqurq6ysrK2tra6urq+vr7CwsLGxsbKysrOzs7S0tLW1tba2tre3t7i4uLm5ubq6uru7u7y8vL29vb6+vr+/v8DAwMHBwcLCwsPDw8TExMXFxcbGxsfHx8jIyMnJycrKysvLy8zMzM3Nzc7Ozs/Pz9DQ0NHR0dLS0tPT09TU1NXV1dbW1tfX19jY2NnZ2dra2tvb29zc3N3d3d7e3t/f3+Dg4OHh4eLi4uPj4+Tk5OXl5ebm5ufn5+jo6Onp6erq6uvr6+zs7O3t7e7u7u/v7/Dw8PHx8fLy8vPz8/T09PX19fb29vf39/j4+Pn5+fr6+vv7+/z8/P39/f7+/v///zGRdCMAAAA6dFJOU////////////////////////////////////////////////////////////////////////////wA3wP8KAAAB5klEQVR42uzXYVfaMBQG4Ju2CIoU42uRTTMNtVNaFTuzNfn/f2wfKLPQloTwyTP7jXPyPk1ubsIpmSMf+gK+gP8RICKiIwA6EiASIjwCIBIiDJk3wEiIMGIDX4CxQIRRNBh47gJjQRCE0cmJ5zYyFgRBx/tdgSEbBUHYlXcDhsPT0ehsfH6+rxOxb/6T0758AwD685N4Or24MDagW+B8Momn08tLYwfQmY/j+CqZXRsXAB35eRx/S2Yz+3HuFDifz7/f3NzeGldgW2BcWPLNPmgLjAnx4+7u/t7xRgIgZUNgbGHNb3ciINP0n8DYYhEx9vBwwJ0IpFlWC5yPHfK7ZwHI6jpwPh7/fHx8ejIHAsASgOE8d8p3AEUBgPM8z5+fX14O/l+ogdckzwcu+fZ9ABQAkuRqtXp7M15AWQLy12r1/m48AaWklNe//xhPAEopKdF/w1gBKKUAR6ETgFKlq9DexqoCUJZFUSxdBGrnq/XLi2KJzC7sHqYPAACy1CpQa/2beQNAmkqbQH359U8pbXWgnflvj4d9L6g5dDfvItDevINA9TCte0Y6AQD0eve6huwX6GP+2u30tIF6mdoXALTedJ8foPWmfY0nUFX9FXQBqqqqtG++BjwLuCmi9/qbwCf+Zvo7ACxvPLBGH0v7AAAAAElFTkSuQmCC" alt="ResourcePack Hub" /></div><span>RESOURCEPACK <span style="color:#a78bfa">HUB</span></span></div><div class="topnote">دنیای ریسورس‌پک‌های ماینکرفت</div></header>
+<section class="hero">
+<div class="pill"><span class="dot"></span> اتصال</div>
+<h1>ریسورس‌پک مورد علاقت رو<br><span>پیدا و دانلود کن</span></h1>
+<p class="sub">اسم پک رو جستجو کن، نسخه ماینکرفتت رو انتخاب کن و فایل اصلی رو مستقیم از منبع منتشرکننده دریافت کن.</p>
+<div class="searchbox"><input id="query" type="search" placeholder="مثلاً Faithful, Fresh Animations, Bare Bones ..." autocomplete="off"><button class="btn" id="searchBtn">جستجو ↵</button></div>
+<div class="filters"><select id="gameVersion"><option value="">همه نسخه‌های ماینکرفت</option></select><select id="sort"><option value="relevance">مرتبط‌ترین</option><option value="downloads">بیشترین دانلود</option><option value="updated">آخرین بروزرسانی</option><option value="newest">جدیدترین</option></select></div>
+<div class="stats"><span><b id="resultCount">—</b> نتیجه</span><span><b>Modrinth</b> منبع داده</span><span><b>ZIP</b> فایل پک</span></div>
+</section>
+<div class="sectionhead"><h2 id="listTitle">پک‌های محبوب</h2><span class="count" id="status">در حال آماده‌سازی...</span></div>
+<main class="grid" id="results"><div class="state"><div class="spinner"></div>در حال دریافت ریسورس‌پک‌ها...</div></main>
+<section class="detailpage" id="detailPage"></section>
+
+</div>
+<script>
+const API='https://api.modrinth.com/v2';
+const $=id=>document.getElementById(id);
+const grid=$('results');
+let busy=false, currentOffset=0, currentQuery='', currentGame='', currentSort='relevance', totalHits=0;
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function fmt(n){return new Intl.NumberFormat('fa-IR',{notation:n>999999?'compact':'standard',maximumFractionDigits:1}).format(n||0);}
+function state(msg,spin=false){grid.innerHTML=`<div class="state">${spin?'<div class="spinner"></div>':''}${esc(msg)}</div>`;}
+async function loadGameVersions(){
+ try{const r=await fetch(API+'/tag/game_version');if(!r.ok)throw 0;const data=await r.json();const sel=$('gameVersion');data.filter(x=>x.version_type==='release').slice(0,100).forEach(v=>{const o=document.createElement('option');o.value=v.version;o.textContent='Minecraft '+v.version;sel.appendChild(o);});}catch(e){}
+}
+async function search(loadMore=false){
+ if(busy)return;busy=true;
+ if(!loadMore){
+  currentOffset=0;
+  currentQuery=$('query').value.trim();
+  currentGame=$('gameVersion').value;
+  currentSort=$('sort').value;
+  $('listTitle').textContent=currentQuery?'نتایج جستجو برای «'+currentQuery+'»':'پک‌های محبوب';
+  $('status').textContent='در حال جستجو...';state('در حال جستجوی ریسورس‌پک‌ها...',true);
+ }else{
+  const more=document.getElementById('loadMore');
+  if(more){more.disabled=true;more.textContent='در حال دریافت...';}
+ }
+ const params=new URLSearchParams({query:currentQuery,facets:JSON.stringify([['project_type:resourcepack']]),limit:'24',offset:String(currentOffset),index:currentSort});
+ if(currentGame)params.set('facets',JSON.stringify([['project_type:resourcepack'],['versions:'+currentGame]]));
+ try{
+  const r=await fetch(API+'/search?'+params.toString(),{headers:{'Accept':'application/json'}});
+  if(!r.ok)throw new Error('پاسخ API ناموفق بود ('+r.status+')');
+  const data=await r.json();
+  totalHits=data.total_hits||0;
+  $('resultCount').textContent=fmt(totalHits);
+  const shown=Math.min(currentOffset+data.hits.length,totalHits);
+  $('status').textContent=fmt(shown)+' از '+fmt(totalHits)+' پک';
+  if(!data.hits.length && !loadMore){state('هیچ ریسورس‌پکی پیدا نشد. عبارت دیگری امتحان کن.');return;}
+  const cards=data.hits.map(p=>`<article class="card" data-id="${esc(p.project_id)}">
+   <div class="cover">${p.gallery&&p.gallery[0]?`<img src="${esc(p.gallery[0])}" loading="lazy" alt="">`:''}</div>
+   <div class="cardbody"><div class="titleline">${p.icon_url?`<img class="icon" src="${esc(p.icon_url)}" loading="lazy" alt="">`:'<div class="icon"></div>'}<div style="min-width:0"><div class="name">${esc(p.title)}</div><div class="author">توسط ${esc(p.author)}</div></div></div>
+   <p class="desc">${esc(p.description||'بدون توضیحات')}</p><div class="tags">${(p.categories||[]).slice(0,3).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}${(p.versions||[]).slice(0,2).map(v=>`<span class="tag">${esc(v)}</span>`).join('')}</div>
+   <div class="meta"><span>⬇ ${fmt(p.downloads)} دانلود</span><span>♥ ${fmt(p.follows)} دنبال‌کننده</span></div>
+   <div class="actions"><button class="download" onclick="downloadPack('${esc(p.project_id)}',this)">⬇ دانلود مستقیم</button><button class="project" onclick="showPackDetails('${esc(p.project_id)}')">مشاهده جزئیات پک ←</button></div></div></article>`).join('');
+  if(loadMore) document.getElementById('cards')?.insertAdjacentHTML('beforeend',cards);
+  else grid.innerHTML=`<div id="cards" style="display:contents">${cards}</div><div id="pagination" style="grid-column:1/-1;text-align:center;padding:8px 0 28px"></div>`;
+  currentOffset+=data.hits.length;
+  const pagination=document.getElementById('pagination');
+  if(pagination){
+   if(currentOffset<totalHits){
+    pagination.innerHTML=`<button class="btn" id="loadMore" style="min-width:220px">نمایش پک‌های بیشتر ↓</button><div style="color:var(--muted);font-size:11px;margin-top:10px">نمایش ${fmt(currentOffset)} از ${fmt(totalHits)} پک</div>`;
+    document.getElementById('loadMore').addEventListener('click',()=>search(true));
+   }else{
+    pagination.innerHTML=`<div style="color:var(--green);font-size:12px;padding:12px">✓ همه ${fmt(totalHits)} ریسورس‌پک نمایش داده شدند</div>`;
+   }
+  }
+ }catch(e){
+  if(!loadMore)state('خطا در اتصال به API. اتصال اینترنت را بررسی کن و دوباره تلاش کن. ('+e.message+')');
+  else {const more=document.getElementById('loadMore');if(more){more.disabled=false;more.textContent='تلاش دوباره ↓';}}
+  $('status').textContent='خطا';
+ }finally{busy=false;}
+}
+async function showPackDetails(id){
+ const results=$('results'), hero=document.querySelector('.hero'), head=document.querySelector('.sectionhead'), detail=$('detailPage'), footer=document.querySelector('footer');
+ results.style.display='none';hero.style.display='none';head.style.display='none';footer.style.display='none';
+ detail.style.display='block';detail.innerHTML='<div class="detailloading"><div class="spinner"></div>در حال دریافت اطلاعات پک و نسخه‌ها...</div>';
+ window.scrollTo({top:0,behavior:'smooth'});
+ try{
+  const [pr,vr]=await Promise.all([
+   fetch(API+'/project/'+encodeURIComponent(id)),
+   fetch(API+'/project/'+encodeURIComponent(id)+'/version')
+  ]);
+  if(!pr.ok||!vr.ok)throw new Error('دریافت اطلاعات پک ناموفق بود');
+  const p=await pr.json(), versions=await vr.json();
+  const gallery=(p.gallery||[]).map(g=>`<img src="${esc(g.url)}" loading="lazy" alt="${esc(p.title)}">`).join('');
+  const cover=(p.gallery||[])[0]?.url||p.icon_url||'';
+  const versionCards=versions.map(v=>{
+   const files=(v.files||[]).map(f=>`<div class="fileline"><div><div class="fileinfo">${esc(f.filename)}</div><div class="versionmeta">${f.primary?'فایل اصلی':'فایل' } · ${f.size?fmtBytes(f.size):'حجم نامشخص'}</div></div><a href="${esc(f.url)}" target="_blank" rel="noopener" download>⬇ دانلود فایل</a></div>`).join('');
+   return `<article class="versionitem"><div class="versionhead"><div><div class="versionname">${esc(v.name||v.version_number||'نسخه بدون نام')}</div><div class="versionmeta">Minecraft: ${esc((v.game_versions||[]).join('، ')||'نامشخص')} · ${esc(v.version_type||'release')} · ${v.date_published?new Date(v.date_published).toLocaleDateString('fa-IR'):''}</div></div><span class="tag">⬇ ${fmt(v.downloads)} دانلود</span></div>${files||'<div class="versionmeta">فایلی برای این نسخه ثبت نشده است.</div>'}</article>`;
+  }).join('');
+  detail.innerHTML=`<div class="detailtop"><button class="backbtn" onclick="closePackDetails()">→ بازگشت به نتایج</button><span class="count">صفحه جزئیات ریسورس‌پک</span></div>
+   <div class="detailhero"><div><h2>${esc(p.title)}</h2><div class="author">توسط ${esc(p.author||'سازنده نامشخص')}</div><p>${esc(p.description||'بدون توضیحات')}</p><div class="detailstats"><span>⬇ ${fmt(p.downloads)} دانلود کل</span><span>♥ ${fmt(p.followers)} دنبال‌کننده</span><span>◈ ${versions.length} نسخه</span></div><div class="tags">${(p.categories||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div>${cover?`<img class="detailcover" src="${esc(cover)}" alt="${esc(p.title)}">`:'<div class="detailcover"></div>'}</div>
+   ${gallery?`<h3 class="detailsection">تصاویر این پک</h3><div class="detailgallery">${gallery}</div>`:''}
+   <h3 class="detailsection">نسخه‌ها و فایل‌های دانلود</h3><div class="versionlist">${versionCards||'<div class="state">هنوز نسخه‌ای برای این پک ثبت نشده است.</div>'}</div>`;
+ }catch(e){detail.innerHTML=`<div class="detailtop"><button class="backbtn" onclick="closePackDetails()">→ بازگشت به نتایج</button></div><div class="state">خطا در دریافت جزئیات پک. دوباره تلاش کن.</div>`;}
+}
+function closePackDetails(){
+ $('detailPage').style.display='none';$('results').style.display='grid';
+ document.querySelector('.hero').style.display='block';document.querySelector('.sectionhead').style.display='flex';document.querySelector('footer').style.display='block';
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function fmtBytes(n){if(!n)return '';const u=['B','KB','MB','GB'];let i=0;while(n>=1024&&i<u.length-1){n/=1024;i++;}return n.toFixed(i?1:0)+' '+u[i];}
+async function downloadPack(id,btn){
+ const old=btn.textContent;btn.disabled=true;btn.textContent='در حال دریافت لینک...';
+ try{
+  const game=$('gameVersion').value;
+  const url=new URL(API+'/project/'+encodeURIComponent(id)+'/version');
+  if(game)url.searchParams.set('game_versions',JSON.stringify([game]));
+  const r=await fetch(url);if(!r.ok)throw new Error('نسخه‌ای پیدا نشد');
+  const versions=await r.json();
+  const compatible=versions.filter(v=>v.files&&v.files.length);
+  const stable=compatible.filter(v=>v.version_type==='release');
+  const chosen=(stable.length?stable:compatible)[0];
+  if(!chosen)throw new Error('فایل دانلود موجود نیست');
+  const file=chosen.files.find(f=>f.primary)||chosen.files[0];
+  if(!file||!file.url)throw new Error('لینک فایل موجود نیست');
+  const a=document.createElement('a');a.href=file.url;a.target='_blank';a.rel='noopener';a.download=file.filename||'';document.body.appendChild(a);a.click();a.remove();
+  btn.textContent='✓ لینک دانلود باز شد';setTimeout(()=>{btn.textContent=old;btn.disabled=false;},2200);
+ }catch(e){btn.textContent='نسخه/فایل پیدا نشد';setTimeout(()=>{btn.textContent=old;btn.disabled=false;},2200);}
+}
+$('searchBtn').addEventListener('click',search);
+$('query').addEventListener('keydown',e=>{if(e.key==='Enter')search();});
+$('sort').addEventListener('change',search);
+$('gameVersion').addEventListener('change',search);
+loadGameVersions().finally(search);
+</script>
+</body></html>
